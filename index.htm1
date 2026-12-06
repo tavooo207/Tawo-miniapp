@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TAVO SUPPORT</title>
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 20px;
+  font-family: Tahoma, sans-serif;
+  background: #f5f5fa;
+  color: #171717;
+}
+
+.header {
+  text-align: center;
+  font-size: 23px;
+  font-weight: bold;
+  padding: 15px;
+}
+
+.welcome {
+  background: linear-gradient(120deg,#08c7a2,#3189ed);
+  border-radius: 25px;
+  padding: 30px 20px;
+  color: white;
+  margin-top: 20px;
+  box-shadow: 0 10px 25px #20b9c540;
+}
+
+.welcome h2 {
+  font-size: 23px;
+}
+
+.buy {
+  background: white;
+  color: #2874bd;
+  border: none;
+  border-radius: 18px;
+  padding: 17px 35px;
+  font-size: 18px;
+  font-weight: bold;
+  margin-top: 15px;
+}
+
+.services {
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.card {
+  background: white;
+  padding: 25px 10px;
+  border-radius: 22px;
+  text-align: center;
+  font-weight: bold;
+  box-shadow: 0 5px 15px #0000000c;
+}
+
+.icon {
+  font-size: 32px;
+  margin-bottom: 12px;
+}
+
+.nav {
+  position: fixed;
+  bottom: 12px;
+  left: 15px;
+  right: 15px;
+  background: white;
+  border-radius: 25px;
+  display: flex;
+  justify-content: space-around;
+  padding: 17px 5px;
+  box-shadow: 0 5px 25px #00000015;
+}
+
+.nav div {
+  text-align: center;
+  font-size: 12px;
+  color: #888;
+}
+
+.nav span {
+  display: block;
+  font-size: 23px;
+  margin-bottom: 5px;
+}
+
+.active {
+  color: #12b9c0 !important;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="header">
+  TAVO SUPPORT 🎮
+</div>
+
+<div class="welcome">
+  <h2>سلام، خوش اومدی 👋</h2>
+  <p>به فروشگاه TAVO SUPPORT خوش آمدید.</p>
+  <button class="buy" onclick="alert('بخش خرید به زودی فعال می‌شود')">
+    🛍 خرید اشتراک
+  </button>
+  <p>🎁 تست رایگان خدمات</p>
+</div>
+
+<div class="services">
+
+  <div class="card">
+    <div class="icon">🛍</div>
+    خرید
+  </div>
+
+  <div class="card">
+    <div class="icon">🎁</div>
+    تست رایگان
+  </div>
+
+  <div class="card">
+    <div class="icon">🔗</div>
+    لینک اتصال
+  </div>
+
+  <div class="card">
+    <div class="icon">📱</div>
+    آموزش اتصال
+  </div>
+
+</div>
+
+<div class="nav">
+  <div><span>👤</span>پروفایل</div>
+  <div><span>📋</span>سفارش‌ها</div>
+  <div><span>🛒</span>خرید</div>
+  <div class="active"><span>🏠</span>خانه</div>
+</div>
+
+<script>
+const tg = window.Telegram.WebApp;
+tg.ready();
+tg.expand();
+</script>
+
+</body>
+</html>
